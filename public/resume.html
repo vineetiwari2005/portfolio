@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vineet Tiwari Resume</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0f1420;
+        --panel: #151b29;
+        --text: #eef2ff;
+        --muted: #a7b0c5;
+        --accent: #2d76ff;
+        --accent-2: #f6a84d;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: radial-gradient(circle at top left, rgba(45, 118, 255, 0.25), transparent 32%),
+          linear-gradient(180deg, #0b1020, #101728 55%, #0e1320);
+        color: var(--text);
+        padding: 32px;
+      }
+
+      .page {
+        max-width: 900px;
+        margin: 0 auto;
+        background: rgba(21, 27, 41, 0.94);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 24px;
+        box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+        overflow: hidden;
+      }
+
+      header {
+        padding: 32px 36px 22px;
+        background: linear-gradient(135deg, rgba(45, 118, 255, 0.18), rgba(246, 168, 77, 0.08));
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      h1,
+      h2,
+      h3 {
+        margin: 0;
+      }
+
+      h1 {
+        font-size: 2.5rem;
+      }
+
+      .meta {
+        margin-top: 8px;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      main {
+        display: grid;
+        gap: 22px;
+        padding: 28px 36px 36px;
+      }
+
+      section {
+        display: grid;
+        gap: 12px;
+      }
+
+      .section-title {
+        color: var(--accent-2);
+        font-size: 0.85rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 20px;
+        color: #dbe2f4;
+        line-height: 1.7;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .card {
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid rgba(255, 255, 255, 0.07);
+        border-radius: 18px;
+        padding: 18px;
+      }
+
+      .card p {
+        margin: 8px 0 0;
+        color: var(--muted);
+        line-height: 1.7;
+      }
+
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .tags span {
+        padding: 0.45rem 0.75rem;
+        border-radius: 999px;
+        background: rgba(45, 118, 255, 0.12);
+        border: 1px solid rgba(143, 211, 255, 0.14);
+        color: #dbe8ff;
+        font-size: 0.92rem;
+      }
+
+      @media print {
+        body {
+          background: white;
+          padding: 0;
+          color: #111827;
+        }
+
+        .page {
+          box-shadow: none;
+          border: none;
+          border-radius: 0;
+          max-width: none;
+          background: white;
+        }
+
+        header {
+          background: #f3f6ff;
+          color: #111827;
+        }
+
+        .meta,
+        .card p,
+        ul {
+          color: #374151;
+        }
+
+        .card,
+        section,
+        main,
+        header {
+          break-inside: avoid;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <header>
+        <h1>Vineet Tiwari</h1>
+        <div class="meta">
+          Software Engineer | Competitive Programmer<br />
+          Final-year B.Tech student at IIIT Sri City<br />
+          Chennai, IN | vineet.tiwari2505@gmail.com
+        </div>
+      </header>
+
+      <main>
+        <section>
+          <div class="section-title">About</div>
+          <p>
+            I build scalable systems, optimize workflows, and compete in data structures and algorithms with the same intensity I bring to sports. My work spans Spring Boot, Node.js, REST APIs, databases, multithreading, and AI evaluation.
+          </p>
+        </section>
+
+        <section>
+          <div class="section-title">Experience</div>
+          <div class="grid">
+            <article class="card">
+              <h3>Research Intern, AirDawg Labs</h3>
+              <p>
+                Stress-tested LLMs, created evaluation datasets, and improved reliability checks for internal research tooling while focusing on measurable quality gains.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Competitive Programming Lead, Gradient Club</h3>
+              <p>
+                Built contest culture at IIIT Sri City through mentoring, contests, and hands-on problem-solving sessions.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section>
+          <div class="section-title">Projects</div>
+          <div class="grid">
+            <article class="card">
+              <h3>BookMyJourney</h3>
+              <p>Spring Boot and MySQL movie ticket booking system with RBAC, structured booking flows, and a gamified wallet reward system built around a spinning wheel experience.</p>
+            </article>
+            <article class="card">
+              <h3>Rail Madad</h3>
+              <p>Node.js, Express, and MongoDB backend for railway service workflows, built to handle requests and complaints with clean, maintainable RESTful APIs.</p>
+            </article>
+          </div>
+        </section>
+
+        <section>
+          <div class="section-title">Achievements</div>
+          <ul>
+            <li>LeetCode: 1000+ problems solved, global rank around 9K, India rank around 2K.</li>
+            <li>Codeforces: 1200+ problems solved, peak rating 1800, global rank around 11K, India peak rank 468, current rating 1123.</li>
+            <li>ICPC regionalist and CodeChef 4-star rated coder.</li>
+          </ul>
+        </section>
+
+        <section>
+          <div class="section-title">Skills</div>
+          <div class="tags">
+            <span>Java</span>
+            <span>Spring Boot</span>
+            <span>Node.js</span>
+            <span>Express.js</span>
+            <span>MySQL</span>
+            <span>MongoDB</span>
+            <span>PostgreSQL</span>
+            <span>System Design</span>
+            <span>DSA</span>
+            <span>OOP</span>
+            <span>Multithreading</span>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
